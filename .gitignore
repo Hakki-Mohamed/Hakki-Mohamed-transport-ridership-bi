@@ -1,0 +1,23 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Data (raw & processed) =====
+data_raw/
+data_processed/
+
+# ===== Power BI =====
+*.pbix
+*.pbi
+*.tmp
+*.bak
+
+# ===== VS Code / OS =====
+.vscode/
+.DS_Store
+Thumbs.db
