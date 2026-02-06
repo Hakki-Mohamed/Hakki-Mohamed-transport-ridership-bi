@@ -12,12 +12,18 @@ data_raw/
 data_processed/
 
 # ===== Power BI =====
+# On ignore tous les dashboards Power BI par défaut
 *.pbix
 *.pbi
 *.tmp
 *.bak
 
+# MAIS on autorise le dashboard final pour le jury
+!powerbi/
+!powerbi/Dashboard – Urban Transport BI.pbix
+
 # ===== VS Code / OS =====
 .vscode/
 .DS_Store
 Thumbs.db
+
